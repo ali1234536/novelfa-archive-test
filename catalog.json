@@ -1,34 +1,44 @@
 [
   {
-    "id": "orv-vol-1",
-    "title": "دیدگاه خواننده دانای کل - جلد اول",
+    "id": "orv",
+    "title": "دیدگاه خواننده دانای کل",
+    "subtitle": "Omniscient Reader's Viewpoint",
     "type": "webnovel",
-    "genre": "فانتزی، اکشن",
-    "version": "جلد ۱",
-    "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_1_%40NovelFa.epub"
-  },
-  {
-    "id": "orv-vol-2",
-    "title": "دیدگاه خواننده دانای کل - جلد دوم",
-    "type": "webnovel",
-    "genre": "فانتزی، اکشن",
-    "version": "جلد ۲",
-    "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_2_%40NovelFa.epub"
-  },
-  {
-    "id": "orv-vol-3",
-    "title": "دیدگاه خواننده دانای کل - جلد سوم",
-    "type": "webnovel",
-    "genre": "فانتزی، اکشن",
-    "version": "جلد ۳",
-    "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_3_%40NovelFa.epub"
-  },
-  {
-    "id": "orv-vol-4",
-    "title": "دیدگاه خواننده دانای کل - جلد چهارم",
-    "type": "webnovel",
-    "genre": "فانتزی، اکشن",
-    "version": "جلد ۴",
-    "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_4_%40NovelFa.epub"
+    "status": "پایان یافته",
+    "author": "Sing Shong",
+    "translator": "@NovelFa",
+    "genre": "فانتزی، اکشن، آخرالزمانی، ماجراجویی",
+    "description": "کیم دوکجا تنها کسی است که پایان یک وب‌ناول ناشناخته به نام «سه راه برای بقا در یک دنیای ویران‌شده» را خوانده است. روزی که آخرین چپتر رمان منتشر می‌شود، دنیای واقعی دقیقاً به همان داستان تبدیل می‌گردد و حالا کیم دوکجا با دانشی که از آینده دارد باید برای بقا در سناریوهای مرگبار بجنگد.",
+    "cover": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/orv_cover.jpg",
+    "volumes": [
+      {
+        "id": "orv-vol-1",
+        "title": "جلد اول",
+        "version": "نسخه ۱.۰",
+        "size": "۱.۵۸ مگابایت",
+        "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_1_%40NovelFa.epub"
+      },
+      {
+        "id": "orv-vol-2",
+        "title": "جلد دوم",
+        "version": "نسخه ۱.۰",
+        "size": "۰.۹۲ مگابایت",
+        "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_2_%40NovelFa.epub"
+      },
+      {
+        "id": "orv-vol-3",
+        "title": "جلد سوم",
+        "version": "نسخه ۱.۰",
+        "size": "۰.۸۹ مگابایت",
+        "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_3_%40NovelFa.epub"
+      },
+      {
+        "id": "orv-vol-4",
+        "title": "جلد چهارم",
+        "version": "نسخه ۱.۰",
+        "size": "۱.۲۴ مگابایت",
+        "url": "https://raw.githubusercontent.com/ali1234536/novelfa-archive-test/main/Omniscient_Readers_Viewpoint_Volume_4_%40NovelFa.epub"
+      }
+    ]
   }
 ]
